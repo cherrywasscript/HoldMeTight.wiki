@@ -30,6 +30,7 @@ carried is dependant on their location in your inventory
         - entities cannot be heard by skulk entities at 1/10 and below
         - entities can move freely through cobwebs at 1/16 and below
         - entities can climb any "climbable block" (currently blocks with the tags: dirt, sand, wool, or wool carpet) at 0.8x and below
+        - entities can swim in cauldrons so long as they can fit inside
         - entities can climb any block (as well as other entities though this is still quite buggy on servers from my testing) while holding a slimeball and at 0.8x and below
         - entities cannot trigger or interact with numerous redstone related items when at 1/10 or below, these are: cannot trigger pressure plate; cannot activate buttons; cannot pull levers; cannot open doors
         - entities have new collision with items that do not usually have collision or have more simple collisions while at certain sizes and below
@@ -42,3 +43,5 @@ carried is dependant on their location in your inventory
 - along with those interactions mining speed, damage dealt, and damage taken all scale based on entity scale (these can each be toggled off using a config but are on by default)
 
 - using the preference menu key (default "]") you can currently set your maximum, minimum and default sizes. any scaling done by this mod will then not take you past your maximum or below your minimum and any "reset size" function done by this mod such as with the remotes will return you to your set default
+
+- adds placing of glass bottles and the storing of entities inside of them while placed
